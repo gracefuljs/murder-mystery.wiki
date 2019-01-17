@@ -18,4 +18,17 @@ Characters will give basic responses that are flavored by their personalities.
 These ideas may or may not make it in. It depends on how much complexity they will add.
 
 * __Finding physical evidence to corroborate a suspect's testimony__: If, in the future, other characters who aren't the killer can lie, it will become necessary to find other means of finding the truth. It would be possible to call these characters out on their lies and provide evidence of it, forcing them to tell the truth.
-* __Character relationships affecting their likelihood of lying__: Characters who like or even love each other will lie to protect each other, and characters who dislike or hate another might lie in order to falsely implicate them. 
+* __Character relationships affecting their likelihood of lying__: Characters who like or love another will lie to protect them, and characters who dislike or hate another might lie in order to falsely implicate them. 
+
+## Questions To Answer Before Moving Forward:
+* __Mystery Solving__
+  * What will be the result of making a false accusation?
+  * Is there a time or move limit?
+  * When can the player begin making accusations?
+  * How can the player corroborate the various testimonies?
+  * How can the player keep track of acquired information?
+* __Mystery Creation__
+  * In what order is all the data generated?
+  * How is it all sorted?
+  * How will clues be generated? What are all the types of clues that can be generated?
+  * How can the game ensure that only one character can conceivably be the murderer?
