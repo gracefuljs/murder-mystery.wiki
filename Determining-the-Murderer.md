@@ -13,3 +13,8 @@ Here is a general table of what that evidence will be used for. While some suspe
 |suspect 1|    no   |   no    |   yes  |  no   |    no      |
 |suspect 2|    no    |   no     |    no  | no     |   yes       |
 |suspect 3|    yes   |   yes    |   yes  |    yes |   yes     |  
+
+## Eliminating Suspects
+To keep the game from becoming too easy, most clues must be kept vague and cannot directly point to only one or two characters. The last thing we need is to have a single clue that points to only one person in the game, rendering it already solved. When generating clues, the number of applicable characters must be taken into account.
+
+The Zebra puzzle is mentioned in the inspiration page. While it's not entirely applicable for this project, it does introduce some useful ideas, including the use of boolean algebra to make deductions. This will make it much easier for the program to notice when too specific clues occur.
