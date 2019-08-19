@@ -8,3 +8,5 @@ Other features include:
 * Procedurally generated elements, including details of the mystery and suspect personalities.
 * A free-roaming map system.
 * Seeds to save or replay mysteries.
+
+The coding style will be largely functional and declarative.
