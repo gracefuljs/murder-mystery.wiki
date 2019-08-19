@@ -30,3 +30,6 @@ So, to recap, clues
 * have a truthiness that determines a suspect's culpability
 * have a narrative type that can be expanded using variables
 * are paired with another clue to tell a full narrative
+
+
+`const Clue = function(narrarive, implicationTruth, strength)`
