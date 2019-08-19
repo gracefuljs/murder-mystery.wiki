@@ -8,7 +8,7 @@ An amazing [FMV game](https://en.wikipedia.org/wiki/Interactive_movie) in which 
 ## Murder at Masquerade Manor
 [Game Jolt Download](https://gamejolt.com/games/murder-at-masquerade-manor/19336)
 
-A simpler but no less entertaining game of the same concept. Another direct inspiration. It features a procedually generated mystery and a creepy atmosphere. Like Contradiction, the player must solve the murder by interviewing witnesses. Unlike Contradiction, only one character is lying, and there is no confronting them. Also, if the player isn't careful, the killer will make them their next victim.
+A simpler but promising game of the same concept. Another direct inspiration. It features a procedurally generated mystery and a creepy atmosphere. Like Contradiction, the player must solve the murder by interviewing witnesses. Unlike Contradiction, only one character is lying, and there is no confronting them. Also, if the player isn't careful, the killer will make them their next victim.
 
 ## Zebra Puzzle (Einstein's Riddle)
 [Wikipedia](https://en.wikipedia.org/wiki/Zebra_Puzzle) | [Puzzles to try](http://mensus.net/brain/logic.shtml)
