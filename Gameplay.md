@@ -1,4 +1,3 @@
-# Gameplay
 
 This murder mystery will feature a "spot the liar" style of gameplay. Players will interview witnesses and compare their testimonies to determine which of them is the murderer. As of now, only the murderer will lie; however, later down the line, other characters will lie for various reasons.
 
@@ -14,6 +13,11 @@ These questions establish an alibi (or a lack thereof), link a character with th
 
 Characters will give basic responses that are flavored by their personalities.
 
+Perhaps after a character makes a statement, then that statement could unlock more dialogue options.
+
+## Making Accusations
+One idea for preventing the player from making an accusation until they had a good idea of the culprit is to include a character that will instantly kill or banish whoever the player points out as the culprit. Perhaps it's via magical means that will somehow indicate whether or not the player is right. If the player is wrong, this character will become irate and the player would suffer the same fate. As of now, there is no time or move limit. In order to make an official accusation, the player must report to this character. The player can make an accusation at any time. 
+
 ## Other Ideas
 These ideas may or may not make it in. It depends on how much complexity they will add.
 
@@ -23,8 +27,8 @@ These ideas may or may not make it in. It depends on how much complexity they wi
 ## Questions To Answer Before Moving Forward:
 * __Mystery Solving__
   * What will be the result of making a false accusation?
-  * Is there a time or move limit?
-  * When can the player begin making accusations?
+  * ~~Is there a time or move limit?~~
+  * ~~When can the player begin making accusations?~~
   * How can the player corroborate the various testimonies?
   * How can the player keep track of acquired information?
 * __Mystery Creation__
