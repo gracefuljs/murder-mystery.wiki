@@ -12,13 +12,15 @@
 
 Before interviewing suspects, the player needs to gather evidence from the crime scene itself. After that, the player must gather clues from statements from all suspects and match them with that evidence.
 
-Here is a general table of what that evidence will be used for. While some suspects can have traits that point them toward being the culprit, only one character is allowed to, and in fact must have, all these traits in order to be considered the culprit.
+Here is a general table of what that evidence will be used for. While some suspects can have traits that point them toward being the culprit, only one character is allowed to, and in fact must have, all these traits in order to be considered the culprit.  
 
-|| location | activity | weapon | motive | noteworthy |
-|---| :--------: | -------- | ------ | ------ | ---------- |
-|suspect 1|    no   |   no    |   yes  |  no   |    no      |
-|suspect 2|    no    |   no     |    no  | no     |   yes       |
-|suspect 3|    yes   |   yes    |   yes  |    yes |   yes     |  
+(1) denotes implication and (0) denotes exoneration.
+
+|         | alibi | weapon | motive | noteworthy |
+|---------|:--------: |:------:|:------:|:------:|
+|suspect 1|    (0)    |   (1)  |  (0)   |   (0)  |
+|suspect 2|    (0)    |   (0)  |  (0)   |   (1)  |
+|suspect 3|    (1)    |   (1)  |  (1)   |   (1)  |  
 
 ## Eliminating Suspects
 To keep the game from becoming too easy, most clues must be kept vague and cannot directly point to only one or two characters. The last thing we need is to have a single clue that points to only one person in the game, rendering it already solved. When generating clues, the number of applicable characters must be taken into account.
