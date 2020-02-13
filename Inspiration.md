@@ -11,7 +11,7 @@ An amazing [FMV game](https://en.wikipedia.org/wiki/Interactive_movie) in which 
 A simpler but promising game of the same concept. Another direct inspiration. It features a procedurally generated mystery and a creepy atmosphere. Like Contradiction, the player must solve the murder by interviewing witnesses. Unlike Contradiction, only one character is lying, and there is no confronting them. Also, if the player isn't careful, the killer will make them their next victim.
 
 ## Zebra Puzzle (Einstein's Riddle)
-[Wikipedia](https://en.wikipedia.org/wiki/Zebra_Puzzle) | [Puzzles to try](http://mensus.net/brain/logic.shtml)
+[Wikipedia](https://en.wikipedia.org/wiki/Zebra_Puzzle) | [Puzzles to try](https://www.brainzilla.com/logic/zebra/)
 
 A well-known logic puzzle that utilizes deduction in order to solve it. Typically, you are given a certain number of houses along with a certain number of attributes that can be applied to each house. Each of these attributes can only be linked to one house. To figure out what is linked to what, you are given a list of clues that you can use to make further deductions. 
 
