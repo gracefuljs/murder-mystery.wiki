@@ -10,6 +10,13 @@ An amazing [FMV game](https://en.wikipedia.org/wiki/Interactive_movie) in which 
 
 A simpler but promising game of the same concept. Another direct inspiration. It features a procedurally generated mystery and a creepy atmosphere. Like Contradiction, the player must solve the murder by interviewing witnesses. Unlike Contradiction, only one character is lying, and there is no confronting them. Also, if the player isn't careful, the killer will make them their next victim.
 
+## A Matter of Murder
+[Home Page](http://www.matterofmurder.com/)
+
+Practically a superior clone of the game that I wanted to make. Like the above games, it features procedurally generated mysteries, map movement and collecting items and statements to solve the case. It also features a wide variety of puzzles that change the overall narrative and approach to the mystery.
+
+-The game has several categories of puzzles. Sometimes you have to piece together a sequence of events in order to find the last person who encountered the victim alive. Sometimes you must spot the liar. This game presents certain puzzle pieces in ways I'd never even considered.
+
 ## Zebra Puzzle (Einstein's Riddle)
 [Wikipedia](https://en.wikipedia.org/wiki/Zebra_Puzzle) | [Puzzles to try](https://www.brainzilla.com/logic/zebra/)
 
