@@ -3,7 +3,7 @@ The best way to learn how to do something is to see how other people do it, righ
 ## Contradiction: Spot the Liar!
 [Official Website](https://baggycat.com/contradiction/)
 
-An amazing [FMV game](https://en.wikipedia.org/wiki/Interactive_movie) in which you play as a detective who solves a murder by interviewing suspects and spotting contradictions in their testimony. Obviously a direct inspiration. The player wanders around the environment and collects items of interest that can be used as topics to ask suspects. The story advances when the player catches a suspect in a lie and confronts them about it.
+An amazing [FMV game](https://en.wikipedia.org/wiki/Interactive_movie) in which you play as a detective who solves a murder by interviewing suspects and spotting contradictions in their testimony. Obviously a direct inspiration. The player wanders around the environment and collects items and topics of interest that can be used as topics to ask suspects. The story advances when the player catches a suspect in a lie and confronts them about it.
 
 ## Murder at Masquerade Manor
 [Game Jolt Download](https://gamejolt.com/games/murder-at-masquerade-manor/19336)
@@ -13,7 +13,7 @@ A simpler but promising game of the same concept. Another direct inspiration. It
 ## A Matter of Murder
 [Home Page](http://www.matterofmurder.com/)
 
-Practically a superior clone of the game that I wanted to make. Like the above games, it features procedurally generated mysteries, map movement and collecting items and statements to solve the case. It also features a wide variety of puzzles that change the overall narrative and approach to the mystery.
+Practically a superior version of the game that I wanted to make. Like the above games, it features procedurally generated mysteries, map movement and collecting items and statements to solve the case. It also features a wide variety of puzzles that change the overall narrative and approach to the mystery.
 
 -The game has several categories of puzzles. Sometimes you have to piece together a sequence of events in order to find the last person who encountered the victim alive. Sometimes you must spot the liar. This game presents certain puzzle pieces in ways I'd never even considered.
 
@@ -32,3 +32,16 @@ Lots of fun. In this game, you play as a defense attorney who must prepare and p
 While these present concepts that are too complex for what I want to do at the moment, they are brimming with wonderful ideas that I wouldn't mind taking on at some point.
 * [Mark Brown: What Makes a Good Detective Game? | Game Maker's Toolkit](https://www.youtube.com/watch?v=gwV_mA2cv_0)
 * [Mr. Wendal: Games That Make You Feel Like Sherlock](https://www.youtube.com/watch?v=vds-CtGZdyk) 
+
+## Games Mentioned in the Above Essays
+* Detective Grimoire
+* The Trace
+* Life is Strange
+* Papers, Please
+* The Shivah
+* Her Story
+* Blackwell Convergence
+* Sherlock Holmes: Consulting Detective
+* Eagle Eye Mysteries
+* Return of the Obra Dinn
+* The Vanishing of Ethan Carter
