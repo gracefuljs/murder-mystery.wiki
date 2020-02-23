@@ -18,6 +18,8 @@ Perhaps after a character makes a statement, then that statement could unlock mo
 ## Making Accusations
 One idea for preventing the player from making an accusation until they had a good idea of the culprit is to include a character that will instantly kill or banish whoever the player points out as the culprit. Perhaps it's via magical means that will somehow indicate whether or not the player is right. If the player is wrong, this character will become irate and the player would suffer the same fate. As of now, there is no time or move limit. In order to make an official accusation, the player must report to this character. The player can make an accusation at any time. 
 
+Another interesting idea that would add a limit is to add an "authority" or "reputation" meter. Perhaps the longer than the player takes to solve the case, the more this meter would go down. The lower this meter is, the less seriously the other characters would take the player, meaning that they will be less likely to answer their questions. When the bar is empty, the characters would have no respect for the player anymore and they will be kicked off the case.
+
 ## Other Ideas
 These ideas may or may not make it in. It depends on how much complexity they will add.
 
