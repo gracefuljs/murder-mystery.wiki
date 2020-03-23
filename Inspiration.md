@@ -3,7 +3,9 @@ The best way to learn how to do something is to see how other people do it, righ
 ## Contradiction: Spot the Liar!
 [Official Website](https://baggycat.com/contradiction/)
 
-An amazing [FMV game](https://en.wikipedia.org/wiki/Interactive_movie) in which you play as a detective who solves a murder by interviewing suspects and spotting contradictions in their testimony. Obviously a direct inspiration. The player wanders around the environment and collects items and topics of interest that can be used as topics to ask suspects. The story advances when the player catches a suspect in a lie and confronts them about it.
+An amazing [FMV game](https://en.wikipedia.org/wiki/Interactive_movie) in which you play as a detective who solves a murder by interviewing suspects and spotting contradictions in their testimonies. Obviously a direct inspiration. The player wanders around the environment and collects items and topics of interest that can be used as topics to ask suspects. The story advances when the player catches a suspect in a lie and confronts them about it.
+
+-In this game, instead of just the murderer lying, all suspects can lie for any reason. Sometimes other people's statements can be used to bring up contradictions as well.
 
 ## Murder at Masquerade Manor
 [Game Jolt Download](https://gamejolt.com/games/murder-at-masquerade-manor/19336)
